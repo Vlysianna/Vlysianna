@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Satria Jati"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-v2-dark.svg"><img src="assets/hero-v2-light.svg" width="100%" alt="Hi, I'm Satria Jati"></picture>
 
 <a href="mailto:satriajatidwiyansyah@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Email"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Vlysianna"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="GitHub"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/satria-jati-dwiyansyah-780116289/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="LinkedIn"></picture></a>&nbsp;&nbsp;<a href="https://www.instagram.com/satriaa.jt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-4-dark.svg"><img src="assets/button-4-light.svg" width="auto" alt="Instagram"></picture></a>
 
