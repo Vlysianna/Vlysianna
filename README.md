@@ -1,63 +1,14 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/m3-banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/m3-banner-light.svg" />
-  <img alt="Satria Jati — Fullstack Web Engineer" src="./assets/m3-banner-light.svg" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Satria Jati"></picture>
 
-<br />
+<a href="mailto:satriajatidwiyansyah@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Email"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Vlysianna"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="GitHub"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/satria-jati-dwiyansyah-780116289/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="LinkedIn"></picture></a>&nbsp;&nbsp;<a href="https://www.instagram.com/satriaa.jt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-4-dark.svg"><img src="assets/button-4-light.svg" width="auto" alt="Instagram"></picture></a>
 
-[![Email](https://img.shields.io/badge/Email-satriajatidwiyansyah%40gmail.com-5941B0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:satriajatidwiyansyah@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Satria%20Jati-9C3A5E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satria-jati-dwiyansyah-780116289/)
-[![Instagram](https://img.shields.io/badge/Instagram-%40satriaa.jt-5E5A71?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/satriaa.jt)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
----
-
-### Selected Work
-
-| Project | Role | Stack | Year | Link |
-| :--- | :--- | :--- | :---: | :---: |
-| **Barcode Presence** — Digital Attendance System with geofencing & scheduled clock-out | Fullstack | `React` `Laravel` `MySQL` `Tailwind` | 2024 | [Repository](https://github.com/Vlysianna/Barcode-Presence-Apl) |
-| **Dkasir** — Web-based Point of Sale & marketing landing page for modern retail | Frontend | `React` `TypeScript` `Vue` `MySQL` | 2025 | [Live](https://dkasir.id) |
-| **TwoDev** — Candidate verification & certification workflow platform for LSP | Frontend | `React` `Tailwind` `Framer Motion` | 2025 | [Live](https://lspsmkn24jakarta.com/twodev/auth/login) |
-
----
-
-### Technical Architecture
-
-**Frontend Engineering**
-
-![React](https://img.shields.io/badge/React-E5DEFF?style=for-the-badge&logo=react&logoColor=190061)
-![Next.js](https://img.shields.io/badge/Next.js-E5DEFF?style=for-the-badge&logo=nextdotjs&logoColor=190061)
-![Vue](https://img.shields.io/badge/Vue-E5DEFF?style=for-the-badge&logo=vuedotjs&logoColor=190061)
-![Nuxt](https://img.shields.io/badge/Nuxt-E5DEFF?style=for-the-badge&logo=nuxtdotjs&logoColor=190061)
-![TypeScript](https://img.shields.io/badge/TypeScript-E5DEFF?style=for-the-badge&logo=typescript&logoColor=190061)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-E5DEFF?style=for-the-badge&logo=tailwindcss&logoColor=190061)
-
-**Backend, Data & Tooling**
-
-![Laravel](https://img.shields.io/badge/Laravel-FFD8E4?style=for-the-badge&logo=laravel&logoColor=3D001C)
-![Node.js](https://img.shields.io/badge/Node.js-FFD8E4?style=for-the-badge&logo=nodedotjs&logoColor=3D001C)
-![Go](https://img.shields.io/badge/Go-FFD8E4?style=for-the-badge&logo=go&logoColor=3D001C)
-![Express](https://img.shields.io/badge/Express-FFD8E4?style=for-the-badge&logo=express&logoColor=3D001C)
-![MySQL](https://img.shields.io/badge/MySQL-E4DDF8?style=for-the-badge&logo=mysql&logoColor=1B182B)
-![SQLite](https://img.shields.io/badge/SQLite-E4DDF8?style=for-the-badge&logo=sqlite&logoColor=1B182B)
-![Git](https://img.shields.io/badge/Git-E4DDF8?style=for-the-badge&logo=git&logoColor=1B182B)
-
----
-
-### Honors & Awards
-
-- **2nd Place — National Web Competition (SMK Se-Indonesia)** · *Sagasitas Tech for Indonesia* (`2024`)
-- **Top 10 Finalist — National Web Competition** · *IT's Day* (`2025`)
-
----
-
-<div align="center">
-
-*Designed with a Material 3 Expressive visual language — clean tonal surfaces, organic geometry, and intentional craft.*
+<a href="https://github.com/Vlysianna/Barcode-Presence-Apl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-barcode-dark.svg"><img src="assets/project-barcode-light.svg" width="49%" alt="Barcode Presence"></picture></a>&nbsp;<a href="https://dkasir.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dkasir-dark.svg"><img src="assets/project-dkasir-light.svg" width="49%" alt="Dkasir"></picture></a>
+<a href="https://lspsmkn24jakarta.com/twodev/auth/login"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-twodev-dark.svg"><img src="assets/project-twodev-light.svg" width="49%" alt="TwoDev"></picture></a>&nbsp;<a href="https://drive.google.com/file/d/15_xKMx4GQ5i0QWgvWBzPB7ePFJqndZEO/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-honors-dark.svg"><img src="assets/project-honors-light.svg" width="49%" alt="Honors &amp; Awards"></picture></a>
 
 </div>
